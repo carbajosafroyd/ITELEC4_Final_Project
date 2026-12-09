@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-12-09 02:18:55",
+  "source": "http-live",
+  "pir": 0,
+  "temp_c": 1.1,
+  "humidity": 50.0,
+  "temp_slope": 0.0,
+  "mq2_raw": 968.0,
+  "mq2_slope": 0.0,
+  "curr_rms": 0.09,
+  "curr_var": 0.0,
+  "secs_since_pir": 30.5,
+  "pred_id": 0,
+  "pred_name": "Idle",
+  "short_label": "IDLE",
+  "confidence": 56.2,
+  "probabilities": {
+    "Idle": 56.2,
+    "Safe Active Cooking": 2.2,
+    "Unattended Overheat": 1.7,
+    "LPG Leak / Arc Fault": 39.9
+  },
+  "command": {
+    "valve": "OPEN",
+    "relay": "ON",
+    "alert": 0,
+    "label": "IDLE"
+  }
+}
