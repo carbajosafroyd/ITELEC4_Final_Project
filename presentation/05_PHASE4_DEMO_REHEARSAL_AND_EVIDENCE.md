@@ -4,6 +4,23 @@
 
 ---
 
+
+## Start both terminals fresh in 20 seconds:                                                                                           
+                                                                                                                                      
+  1. Terminal 1 (Start http_bridge.py + Streamlit):                                                                                   
+    cd C:\Users\Admin\Documents\3rdYearProjects\ITELEC4_Final_Project\prototype                                                       
+    .\run_demo.ps1                                                                                                                    
+                                                                                                                                      
+  2. Terminal 2 (Open a fresh HTTPS tunnel):                                                                                          
+    ssh -R 80:127.0.0.1:8000 nokey@localhost.run                                                                                      
+                                                                                                                                      
+  3. In app.tinkered.ai: Copy the new https://xxxxxx.lhr.life URL printed by Terminal 2 into HTTP_ENDPOINT:                           
+    const char* HTTP_ENDPOINT = "https://xxxxxx.lhr.life/telemetry";                                                                  
+  Then click Start Simulation—those 502 errors will turn into live updates on Streamlit (Source: http-live). 
+
+
+
+
 ## Pre-Demo Checklist
 - [ ] `.\run_demo.ps1` running (`worker.py` + `Streamlit` open at `http://localhost:8501`)
 - [ ] `app.tinkered.ai` simulation running with `#define DEMO_STAGE 3`
